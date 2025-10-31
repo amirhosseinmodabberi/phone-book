@@ -135,6 +135,7 @@ fun ContactItem(
     }
 }
 
+/*
 @Preview(showBackground = true)
 @Composable
 private fun ContactListScreenPreview() {
@@ -174,4 +175,4 @@ private fun ContactItemPreview() {
         contact = contact,
         onDeleteContact = {}
     )
-}
+}*/
